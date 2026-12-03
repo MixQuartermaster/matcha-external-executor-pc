@@ -1,0 +1,6 @@
+{
+  "application": "Matcha External Executor",
+  "version": "v3.1.5",
+  "platform": "Windows x64",
+  "autoBackup": true
+}
